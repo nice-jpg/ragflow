@@ -58,6 +58,7 @@ const OllamaModal = ({
   const { t } = useTranslate('setting');
 
   const handleOk = async () => {
+    debugger;
     const values = await form.validateFields();
     const modelType =
       values.model_type === 'chat' && values.vision
@@ -77,6 +78,7 @@ const OllamaModal = ({
 
   const handleKeyDown = async (e: React.KeyboardEvent) => {
     if (e.key === 'Enter') {
+      debugger;
       await handleOk();
     }
   };
